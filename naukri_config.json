@@ -1,0 +1,165 @@
+{
+  "username": "khandelwalpiyush2197@gmail.com",
+  "password": "XXX",
+  "daily_apply_limit": 50,
+  "max_jobs_to_score": 200,
+  "total_experience_years": 5.1,
+  "minimum_score_to_apply": 45,
+
+  "minimum_daily_applications": 35,
+    "fallback_minimum_score_to_apply": 35,
+
+    "adaptive_search_enabled": true,
+    "adaptive_deep_pages": 5,
+    "adaptive_default_pages": 2,
+
+    "naukri_green_must_apply_enabled": true,
+    "hard_reject_score_cap": 30,
+
+  "must_apply_heading_enabled": true,
+  "must_apply_score": 100,
+  "must_apply_experience_tolerance_years": 0.3,
+  "must_apply_titles": [
+    "devops engineer",
+    "senior devops engineer",
+    "sr devops engineer",
+    "devops",
+    "devops cloud engineer",
+    "azure devops engineer",
+    "aws devops engineer",
+    "azure devops",
+    "aws devops"
+
+  ],
+
+  "interest_settings": {
+  "early_access_url": "https://www.naukri.com/mnjuser/recommended-earjobs",
+  "profile_url": "https://www.naukri.com/mnjuser/profile?id=&altresid",
+  "max_interest_clicks": 100,
+  "max_profile_sections_to_refresh": 5,
+  "scroll_rounds": 8,
+  "scroll_wait_ms": 1200,
+  "action_wait_ms": 1200,
+  "dry_run": false,
+  "headless": false,
+  "screenshot_debug": true
+},
+
+  "location_priority": [
+    "noida",
+    "delhi",
+    "gurgaon",
+    "pune",
+    "Remote",
+    "hybrid"
+  ],
+
+  "job_age_days": 1,
+  "default_pages_per_keyword": 1,
+  "deep_search_pages": 3,
+  "deep_search_keywords": [
+    "aws devops",
+    "senior devops engineer",
+    "devops engineer",
+    "azure devops"
+  ],
+
+  "priority_skills": [
+    "devops",
+    "aws",
+    "azure",
+    "terraform",
+    "kubernetes",
+    "docker",
+    "jenkins",
+    "gitlab",
+    "github actions",
+    "ci/cd",
+    "ansible",
+    "python",
+    "powershell",
+    "linux",
+    "prometheus",
+    "grafana",
+    "loki",
+    "cloudwatch",
+    "iam",
+    "vpc",
+    "rds",
+    "lambda",
+    "s3",
+    "eks",
+    "aks",
+    "helm"
+  ],
+
+  "search_keywords": [
+    "devops engineer",
+    "site reliability engineer",
+    "aws devops",
+    "azure devops",
+    "senior devops engineer",
+    "cloud engineer",
+    "cloud infrastructure engineer",
+    "cloud operations engineer",
+    "iac engineer",
+    "Infrastructure Automation Engineer",
+    "Azure platform engineer",
+    "AWS platform engineer",
+    "kubernetes engineer",
+    "docker engineer",
+    "terraform engineer",
+    "ansible engineer"
+  ],
+
+  "resume_path": "C:/resume/PiyushKhandelwal_SeniorDevOps_Resume_EY_5Years.pdf",
+
+  "profile": {
+    "full_name": "Piyush Khandelwal",
+    "email": "khandelwalpiyush2197@gmail.com",
+    "phone": "9680964700",
+    "notice_period": "Serving Notice Period",
+    "current_location": "Noida",
+    "preferred_location": "Any",
+    "linkedin_profile": "https://www.linkedin.com/in/khandelwalpiyush2197/",
+
+    "experience": {
+      "devops": 5,
+      "cloud": 5,
+      "aws": 5,
+      "azure": 5,
+      "gcp": 1,
+      "kubernetes": 4,
+      "docker": 4,
+      "terraform": 5,
+      "ansible": 4,
+      "jenkins": 4,
+      "git": 5,
+      "ci_cd": 5,
+      "monitoring_tools": 4,
+      "scripting_languages": 5,
+      "linux": 5,
+      "agile_methodologies": 5,
+      "microservices": 4,
+      "serverless": 2,
+      "security": 3,
+      "database_management": 3,
+      "networking": 3,
+      "infrastructure_as_code": 5,
+      "cloud_migration": 3,
+      "cost_optimization": 3,
+      "performance_optimization": 3
+    },
+
+    "languages": ["Python", "PowerShell", "Bash"],
+    "monitoring_tools": ["Prometheus", "Grafana", "ELK Stack"],
+    "ci_cd_tools": ["Jenkins", "GitLab CI/CD"],
+    "cloud_platforms": ["AWS", "Azure", "GCP"],
+    "configuration_management_tools": ["Ansible", "Puppet"],
+    "container_orchestration": ["Kubernetes", "Docker Swarm"],
+    "infrastructure_as_code_tools": ["Terraform", "CloudFormation"],
+    "security_tools": ["AWS Security Hub", "Azure Security Center", "GCP Security Command Center"],
+    "database_tools": ["MySQL", "PostgreSQL", "MongoDB"],
+    "networking_tools": ["Cisco", "Juniper", "AWS VPC"]
+  }
+}
